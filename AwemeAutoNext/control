@@ -1,0 +1,8 @@
+Package: com.local.awemeautonext
+Name: AwemeAutoNext
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 抖音商城「看广告赚积分」自动点下一个
+Maintainer: local
+Author: local
+Section: Tweaks
